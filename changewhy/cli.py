@@ -4,6 +4,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from changewhy import __version__
 from changewhy.gitref import is_commit
 from changewhy.plugin import SEVERITIES
 from changewhy.report import build_report, write_json
@@ -58,6 +59,7 @@ def _cmd_list_checks(args: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="changewhy")
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_diff = sub.add_parser("diff", help="Compara dos refs de git y explica qué cambió")
