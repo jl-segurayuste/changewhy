@@ -1,5 +1,9 @@
 # changewhy
 
+[![CI](https://github.com/jl-segurayuste/changewhy/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/changewhy/actions/workflows/ci.yml)
+[![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/changewhy/blob/main/pyproject.toml)
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/changewhy/blob/main/LICENSE)
+
 Un changelog real: compara dos versiones de un repo (tags, ramas, commits) y
 explica qué cambió de verdad — no solo lee los mensajes de commit, que
 pueden mentir, faltar o no reflejar el impacto real.
@@ -24,7 +28,7 @@ Total: 3 cambio(s).
 
 ## Así se ve
 
-![Salida de changewhy sobre un proyecto de ejemplo](docs/img/demo.svg)
+![Salida de changewhy sobre un proyecto de ejemplo](https://raw.githubusercontent.com/jl-segurayuste/changewhy/main/docs/img/demo.svg)
 
 <sub>Ejecución real sobre dos versiones etiquetadas de un proyecto de ejemplo (todos los datos son ficticios).</sub>
 
