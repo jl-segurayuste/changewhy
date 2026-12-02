@@ -1,5 +1,6 @@
 # changewhy
 
+[![PyPI](https://img.shields.io/pypi/v/changewhy.svg)](https://pypi.org/project/changewhy/)
 [![CI](https://github.com/jl-segurayuste/changewhy/actions/workflows/ci.yml/badge.svg)](https://github.com/jl-segurayuste/changewhy/actions/workflows/ci.yml)
 [![Python 3.11–3.15](https://img.shields.io/badge/python-3.11%20%E2%80%93%203.15-blue.svg)](https://github.com/jl-segurayuste/changewhy/blob/main/pyproject.toml)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](https://github.com/jl-segurayuste/changewhy/blob/main/LICENSE)
@@ -45,7 +46,9 @@ los commits.
 Todavía no está en PyPI:
 
 ```bash
-pip install git+https://github.com/jl-segurayuste/changewhy.git
+pipx install changewhy    # recomendado para herramientas de línea de comandos
+# o bien
+pip install changewhy
 ```
 
 ## Uso
