@@ -31,7 +31,7 @@ dev = ["pytest>=7.4", "pytest-cov>=5", "mypy==2.4.1", "ruff==0.17.6"]
 Homepage = "https://github.com/jl-segurayuste/changewhy"
 Source = "https://github.com/jl-segurayuste/changewhy"
 Issues = "https://github.com/jl-segurayuste/changewhy/issues"
-Changelog = "https://github.com/jl-segurayuste/changewhy/releases"
+Changelog = "https://github.com/jl-segurayuste/changewhy/blob/main/CHANGELOG.md"
 
 [project.scripts]
 changewhy = "changewhy.cli:main"
