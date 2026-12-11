@@ -33,7 +33,7 @@ def run_checks(
     for name in sorted(names):
         try:
             result = checks[name]().run(repo_path, ref_a, ref_b)
-        except Exception as exc:  # noqa: BLE001 -- aislar un check roto del resto de la ejecucion
+        except Exception as exc:  # noqa: BLE001 -- aislar un check roto del resto de la ejecución
             result = CheckResult(
                 check_name=name,
                 summary=f"El check falló al ejecutarse: {exc}",
