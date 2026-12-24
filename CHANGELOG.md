@@ -7,6 +7,12 @@ release en GitHub; desde la 0.1.6, también su paquete en PyPI. Las versiones an
 
 ## [Sin publicar]
 
+## [0.1.7] — 2026-12-24
+
+### Seguridad
+- Las referencias se pasan a git detrás de `--end-of-options`, para que nunca se tomen como opciones.
+  Es una segunda barrera: ya se validaban antes.
+
 ### Interno
 - Descripción del paquete en PyPI igual que la del repositorio (más clara, sin «--»).
 - CI: comprobación de tipos con mypy y cobertura mínima en todos los jobs de tests.
@@ -68,7 +74,8 @@ release en GitHub; desde la 0.1.6, también su paquete en PyPI. Las versiones an
   AST), dependencias declaradas y órdenes de la CLI añadidas, quitadas o redirigidas. Nunca
   ejecuta el código de ninguna de las dos refs.
 
-[Sin publicar]: https://github.com/jl-segurayuste/changewhy/compare/v0.1.6...HEAD
+[Sin publicar]: https://github.com/jl-segurayuste/changewhy/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/jl-segurayuste/changewhy/releases/tag/v0.1.7
 [0.1.6]: https://github.com/jl-segurayuste/changewhy/releases/tag/v0.1.6
 [0.1.5]: https://github.com/jl-segurayuste/changewhy/releases/tag/v0.1.5
 [0.1.4]: https://github.com/jl-segurayuste/changewhy/releases/tag/v0.1.4
